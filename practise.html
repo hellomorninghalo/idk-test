@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practice</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<div class="practice-page">
+
+<div class="practice-header">
+<div>
+<p id="levelBadge" class="eyebrow">Level</p>
+<h1 id="practiceTitle">Practice Mode</h1>
+<p id="practiceGoal" class="page-subtitle">Start typing when you are ready.</p>
+</div>
+</div>
+
+<div class="mode-buttons">
+<button onclick="setTime(15)">15s</button>
+<button onclick="setTime(30)">30s</button>
+<button onclick="setTime(60)">60s</button>
+</div>
+
+<div class="stats">
+<div><h3>WPM</h3><p id="wpm">0</p></div>
+<div><h3>Accuracy</h3><p id="accuracy">100%</p></div>
+<div><h3>Timer</h3><p id="timer">30</p></div>
+<div><h3>Target</h3><p id="target">0 WPM</p></div>
+</div>
+
+<div class="progress-track"><div id="progressFill"></div></div>
+<div id="textDisplay"></div>
+<input id="textInput" placeholder="Start typing..." autocomplete="off"/>
+<div id="resultPanel" class="result-panel"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
